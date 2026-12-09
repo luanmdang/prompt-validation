@@ -9,5 +9,5 @@ authors:
     given-names: Luan Minh
 version: 0.1.0
 license: MIT
-repository-code: "https://github.com/luanmdang/how-much-validation-does-prompt-optimization-really-need"
-url: "https://github.com/luanmdang/how-much-validation-does-prompt-optimization-really-need"
+repository-code: "https://github.com/luanmdang/prompt-validation"
+url: "https://github.com/luanmdang/prompt-validation"
