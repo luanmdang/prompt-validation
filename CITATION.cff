@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using this software."
+title: "How Much Validation Does Prompt Optimization really Need? Parent-Carry Sampling, Racing and a Hybrid approach"
+type: software
+authors:
+  - family-names: Christodoulou
+    given-names: Velissarios
+  - family-names: Dang
+    given-names: Luan Minh
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/luanmdang/validation-sampling"
+url: "https://github.com/luanmdang/validation-sampling"
