@@ -4,7 +4,7 @@
 Velissarios Christodoulou and Luan Minh Dang · Stanford University
 
 Code and reproduction artifacts for the CS 224V final report with the title above.
-Public repository: [https://github.com/luanmdang/validation-sampling](https://github.com/luanmdang/validation-sampling). Parent-carry sampling
+Public repository: [https://github.com/luanmdang/how-much-validation-does-prompt-optimization-really-need](https://github.com/luanmdang/how-much-validation-does-prompt-optimization-really-need). Parent-carry sampling
 retests questions with variable historical outcomes; racing stops losing challengers early;
 the hybrid adds measurements to improve the per-item scores used for GEPA parent selection.
 
@@ -18,8 +18,8 @@ The live accuracy ranking remains uncertain.
 Python 3.11 or newer. Clone the standalone repository:
 
 ```bash
-git clone https://github.com/luanmdang/validation-sampling.git
-cd validation-sampling
+git clone https://github.com/luanmdang/how-much-validation-does-prompt-optimization-really-need.git
+cd how-much-validation-does-prompt-optimization-really-need
 python -m venv .venv
 source .venv/bin/activate
 pip install -e '.[test]'

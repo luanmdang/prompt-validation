@@ -11,8 +11,8 @@ requires-python = ">=3.11"
 dependencies = ["numpy>=1.26,<3"]
 
 [project.urls]
-Repository = "https://github.com/luanmdang/validation-sampling"
-Issues = "https://github.com/luanmdang/validation-sampling/issues"
+Repository = "https://github.com/luanmdang/how-much-validation-does-prompt-optimization-really-need"
+Issues = "https://github.com/luanmdang/how-much-validation-does-prompt-optimization-really-need/issues"
 
 [project.optional-dependencies]
 test = ["pytest>=8,<10"]
