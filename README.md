@@ -1,17 +1,15 @@
 # How Much Validation Does Prompt Optimization really Need?
 
-**Parent-Carry Sampling, Racing and a Hybrid approach**
+This is the code for the paper **"Parent-Carry Sampling, Racing and a Hybrid approach"**
 Velissarios Christodoulou and Luan Minh Dang · Stanford University
 
-Code and reproduction artifacts for the CS 224V final report with the title above.
-Public repository: [https://github.com/luanmdang/prompt-validation](https://github.com/luanmdang/prompt-validation). Parent-carry sampling
-retests questions with variable historical outcomes; racing stops losing challengers early;
-the hybrid adds measurements to improve the per-item scores used for GEPA parent selection.
+Parent-carry sampling is a method that retests questions with variable historical outcomes. The racing approach stops losing challengers early, while
+the hybrid adds measurements to improve the per-item scores used for GEPA's parent selection.
 
-In four live seeds on HotpotQA, parent-carry sampling validated 22.25 candidates per run,
+In four live seeds on HotpotQA, the parent-carry sampling validated 22.25 candidates per run,
 compared with 11.25 for full validation. Its mean test advantage was 1.58 percentage points
-(95% interval −0.8 to +4.0). The hybrid better preserved the recorded winner in replay.
-The live accuracy ranking remains uncertain.
+(95% interval −0.8 to +4.0). The hybrid preserved the recorded winner in replay better.
+The live accuracy ranking remains uncertain since our results are only up to 4 replay scenarios.
 
 ## Install
 
@@ -59,9 +57,9 @@ Twenty replay trials are a smoke check, not the paper result. Use 3,000 for the 
 | Full-evaluation noise reference | [Noise reference](experiments/noise_reference/README.md) | Repeated matrix and pooled live observations |
 
 The sampler comparison uses Qwen3-14B supplied-context trajectories. Racing's repeated
-matrix uses a Qwen3-8B retrieval program. Live search uses Qwen3-8B with supplied passages.
-Their cost denominators differ: sampler-comparison cost is projected dollars including
-proposal and selector calls; racing and parent-selection cost counts validation rollouts.
+matrix uses a Qwen3-8B retrieval program, while on the other hand, live search uses Qwen3-8B with supplied passages.
+Their cost denominators are different, since sampler-comparison cost is projected dollars including
+proposal and selector calls, while racing and parent-selection cost counts validation rollouts.
 Live budgets count search task executions, including proposal minibatches; reflection and
 final test calls are additional. Replay holds candidate sequences fixed.
 
