@@ -1,6 +1,7 @@
 # How Much Validation Does Prompt Optimization really Need?
 
-This is the code for the paper **"Parent-Carry Sampling, Racing and a Hybrid approach"**
+This is the code for the paper **"Parent-Carry Sampling, Racing and a Hybrid approach"** by 
+
 Velissarios Christodoulou and Luan Minh Dang · Stanford University
 
 Parent-carry sampling is a method that retests questions with variable historical outcomes. The racing approach stops losing challengers early, while
